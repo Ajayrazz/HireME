@@ -1,13 +1,8 @@
 // Import with `import * as Sentry from "@sentry/node"` if you are using ESM
 import * as Sentry from "@sentry/node";
-import { nodeProfilingIntegration } from "@sentry/profiling-node";
 
 Sentry.init({
-  dsn: "https://a02e0dd8c2793be8945509e76328bd26@o4507889359847424.ingest.us.sentry.io/4508872211365888",
-  integrations: [
-    nodeProfilingIntegration(),
-    Sentry.mongooseIntegration()
-  ],
+  dsn: "https://16caa1bf382d5e034a74b1a9b0e05247@o4510693559238656.ingest.us.sentry.io/4510693563432960",
   // Tracing
 //   tracesSampleRate: 1.0, //  Capture 100% of the transactions
 });
