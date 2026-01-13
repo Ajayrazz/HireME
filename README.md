@@ -47,7 +47,7 @@
 ## Installation
 1. Clone the repository:
    ```sh
-   git clone https://github.com/TuShArBhArDwA/HireMe.git
+   git clone https://github.com/Ajayrazz/HireME.git
    cd HireMe
 2. **Install dependencies**
    ```sh
@@ -111,7 +111,7 @@ Contributions are welcome! If you'd like to contribute, follow these steps:
    Click the "Fork" button on the top-right corner of the repository page.
 2. **Clone your forked repository**  
    ```sh
-   git clone https://github.com/TuShArBhArDwA/HireMe.git
+   git clone https://github.com/Ajayrazz/HireME.git
    cd HireMe
 3. **Create a new branch**
    ```sh
@@ -136,3 +136,5 @@ Contributions are welcome! If you'd like to contribute, follow these steps:
 ## License
 - This project is licensed under the [MIT License](LICENSE).
 ## Contact
+GitHub - https://github.com/Ajayrazz
+LinkedIn - https://www.linkedin.com/in/ajay-razz/
